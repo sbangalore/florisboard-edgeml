@@ -259,3 +259,8 @@ fun getGitCommitHash(short: Boolean = false): Provider<String> {
     }
     return execProvider.standardOutput.asText.map { it.trim() }
 }
+
+// EdgeML Federated Learning SDK
+dependencies {
+    implementation("ai.edgeml:android-sdk:1.0.0")
+}
